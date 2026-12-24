@@ -57,6 +57,7 @@ input,select{font-size:16px!important}
 <sc-if value="{{ isRole }}"><div style="background:#F5F7F3;color:#10231F"><section id="role" style="padding:48px 24px 96px"><div style="max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:44px"><div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start"><button type="button" data-click="{{ goRoadmap }}" style="min-height:44px;padding:0 4px;border:0;background:transparent;color:#0E5A4A;font:inherit;font-weight:600;cursor:pointer">&larr; All roles</button><span style="font-weight:700;color:#0E5A4A">Role roadmap</span><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,6vw,56px);line-height:1.1;text-wrap:balance">{{ roleName }}</h2><p style="margin:0;font-size:19px;line-height:1.6;color:#46574F;max-width:680px">{{ roleIntro }}</p><span style="padding:6px 14px;border-radius:999px;font-size:14px;font-weight:700;background:{{ stageBg }};color:{{ stageFg }}">Market today: {{ roleStage }}</span></div><div style="display:flex;flex-direction:column;gap:20px"><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px;line-height:1.2">Your roadmap</h3><p style="margin:0;font-size:16px;line-height:1.6;color:#46574F">Made for 1st and 2nd year students. Go at your own pace and finish each step before the next.</p><div style="display:flex;flex-direction:column"><sc-for list="{{ roleSteps }}" as="p"><div style="display:flex;gap:18px"><div style="flex:none;display:flex;flex-direction:column;align-items:center"><span style="width:40px;height:40px;border-radius:50%;background:#0E5A4A;color:#FFFFFF;font-weight:700;display:flex;align-items:center;justify-content:center">{{ p.num }}</span><span style="flex:1;width:2px;margin-top:6px;background:{{ p.line }}"></span></div><div style="display:flex;flex-direction:column;gap:4px;padding-bottom:28px"><span style="font-size:14px;font-weight:700;color:#8A5300">{{ p.when }}</span><strong style="font-size:20px;font-family:'Space Grotesk',sans-serif">{{ p.title }}</strong><span style="font-size:16px;line-height:1.6;color:#46574F">{{ p.text }}</span></div></div></sc-for></div></div><div style="display:flex;flex-direction:column;gap:20px"><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px;line-height:1.2">Skills you need</h3><div style="display:flex;flex-direction:column;gap:10px"><strong style="font-size:16px">Core skills</strong><div style="display:flex;flex-wrap:wrap;gap:10px"><sc-for list="{{ roleCore }}" as="c"><span style="padding:8px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #BFD6CE;font-size:15px;line-height:1.3">{{ c.t }}</span></sc-for></div></div><div style="display:flex;flex-direction:column;gap:10px"><strong style="font-size:16px">Tools to learn</strong><div style="display:flex;flex-wrap:wrap;gap:10px"><sc-for list="{{ roleTools }}" as="c"><span style="padding:8px 14px;border-radius:999px;background:#FFFFFF;border:1px solid #BFD6CE;font-size:15px;line-height:1.3">{{ c.t }}</span></sc-for></div></div></div><div style="display:flex;flex-direction:column;gap:16px"><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px;line-height:1.2">Market today</h3><div style="background:#FFFFFF;border:1px solid #D5DDD6;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px"><span style="align-self:flex-start;padding:4px 12px;border-radius:999px;font-size:14px;font-weight:700;background:{{ stageBg }};color:{{ stageFg }}">{{ roleStage }}</span><p style="margin:0;font-size:17px;line-height:1.7">{{ roleMarket }}</p><span style="font-size:14px;line-height:1.5;color:#46574F">Based on India hiring reports from Naukri, foundit, CIEL HR and Masai, 2026. Hiring changes fast, so check current job posts before you decide.</span></div></div><div style="display:flex;flex-direction:column;gap:16px"><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:28px;line-height:1.2">Highlights</h3><div style="display:flex;flex-direction:column;gap:12px"><sc-for list="{{ roleHigh }}" as="h"><div style="display:flex;gap:12px;align-items:flex-start;background:#FFFFFF;border:1px solid #D5DDD6;border-radius:14px;padding:16px 18px"><span aria-hidden="true" style="flex:none;color:#0E5A4A;font-weight:700">&#10003;</span><span style="font-size:17px;line-height:1.6">{{ h.t }}</span></div></sc-for></div></div><div style="background:#10231F;color:#FFFFFF;border-radius:24px;padding:clamp(28px,5vw,48px);display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:2px solid #F4A93C"><span style="padding:4px 14px;border-radius:999px;background:#F4A93C;color:#10231F;font-size:14px;font-weight:700">100% free</span><h3 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(26px,4vw,36px);line-height:1.2;text-wrap:balance">Want a personal plan for the {{ roleName }} path?</h3><p style="margin:0;font-size:18px;line-height:1.6;color:#DCEBE5;max-width:620px">Talk to a career guide. Pick the right track for your branch, plan your next 30 days and know what to build first.</p><p style="margin:0;font-size:15px;line-height:1.5;font-weight:700;color:#F4A93C;border:1px solid #F4A93C;border-radius:10px;padding:8px 14px">Only for engineering 1st and 2nd year students.</p><button type="button" data-click="{{ goGuidance }}" style="min-height:56px;padding:0 32px;border-radius:999px;border:0;background:#F4A93C;color:#10231F;font:inherit;font-size:17px;font-weight:700;cursor:pointer">Book My Free Session</button></div><button type="button" data-click="{{ goRoadmap }}" style="align-self:flex-start;min-height:44px;padding:0 4px;border:0;background:transparent;color:#0E5A4A;font:inherit;font-weight:600;cursor:pointer">&larr; Back to all roles</button></div></section></div></sc-if>
 <sc-if value="{{ isPrivacy }}"><div style="background:#F5F7F3;color:#10231F"><section id="privacy" style="padding:56px 24px 96px"><div style="max-width:780px;margin:0 auto;display:flex;flex-direction:column"><span style="font-weight:700;color:#0E5A4A">Legal</span><h2 style="margin:8px 0 0;font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,6vw,52px);line-height:1.1">Privacy Policy</h2><p style="margin:12px 0 0;font-size:15px;color:#46574F">Last updated: 24 December 2026</p><sc-for list="{{ privBlocks }}" as="b"><div style="margin-top:{{ b.mt }};font-size:{{ b.fs }};font-weight:{{ b.fw }};font-family:{{ b.ff }};line-height:1.7;color:{{ b.c }};padding-left:{{ b.pl }}">{{ b.t }}</div></sc-for><div style="margin-top:36px;background:#FFFFFF;border:1px solid #D5DDD6;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px"><strong style="font-size:18px;font-family:'Space Grotesk',sans-serif">Contact us</strong><span style="font-size:16px;line-height:1.6;color:#2B3A34">For any question, request or complaint about your information, write to the AI Disha team:</span><a href="mailto:adminaidisha@gmail.com" style="color:#0E5A4A;font-weight:700;font-size:18px">adminaidisha@gmail.com</a></div><button type="button" data-click="{{ goHome }}" style="align-self:flex-start;margin-top:24px;min-height:44px;padding:0 4px;border:0;background:transparent;color:#0E5A4A;font:inherit;font-weight:600;cursor:pointer">&larr; Back to home</button></div></section></div></sc-if>
 <sc-if value="{{ isTerms }}"><div style="background:#F5F7F3;color:#10231F"><section id="terms" style="padding:56px 24px 96px"><div style="max-width:780px;margin:0 auto;display:flex;flex-direction:column"><span style="font-weight:700;color:#0E5A4A">Legal</span><h2 style="margin:8px 0 0;font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,6vw,52px);line-height:1.1">Terms of Service</h2><p style="margin:12px 0 0;font-size:15px;color:#46574F">Last updated: 24 December 2026</p><sc-for list="{{ termsBlocks }}" as="b"><div style="margin-top:{{ b.mt }};font-size:{{ b.fs }};font-weight:{{ b.fw }};font-family:{{ b.ff }};line-height:1.7;color:{{ b.c }};padding-left:{{ b.pl }}">{{ b.t }}</div></sc-for><div style="margin-top:36px;background:#FFFFFF;border:1px solid #D5DDD6;border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px"><strong style="font-size:18px;font-family:'Space Grotesk',sans-serif">Contact us</strong><span style="font-size:16px;line-height:1.6;color:#2B3A34">Questions about these terms? Write to the AI Disha team:</span><a href="mailto:adminaidisha@gmail.com" style="color:#0E5A4A;font-weight:700;font-size:18px">adminaidisha@gmail.com</a></div><button type="button" data-click="{{ goHome }}" style="align-self:flex-start;margin-top:24px;min-height:44px;padding:0 4px;border:0;background:transparent;color:#0E5A4A;font:inherit;font-weight:600;cursor:pointer">&larr; Back to home</button></div></section></div></sc-if>
+<sc-if value="{{ isCourse }}"><div style="min-height:calc(100vh - 170px);background:#F5F7F3;color:#10231F"><section id="course" style="padding:56px 24px 96px"><div style="max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:20px"><button type="button" data-click="{{ goCourses }}" style="align-self:flex-start;min-height:44px;padding:0 4px;border:0;background:transparent;color:#0E5A4A;font:inherit;font-weight:600;cursor:pointer">&larr; All courses</button><span style="font-weight:700;color:#0E5A4A">Free videos</span><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,6vw,52px);line-height:1.1">{{ courseName }}</h2><p style="margin:0;font-size:17px;line-height:1.6;color:#46574F">Videos are grouped by language. Tap a link to open it on YouTube.</p><div style="display:flex;flex-direction:column;gap:10px;margin-top:8px"><sc-for list="{{ courseRows }}" as="r"><a href="{{ r.u }}" target="_blank" rel="noopener" style="display:flex;align-items:center;min-height:52px;padding:12px 18px;background:#FFFFFF;border:1px solid #D5DDD6;border-left:6px solid #0E5A4A;border-radius:12px;color:#10231F;text-decoration:none;font-weight:600">{{ r.t }}</a></sc-for></div><div style="margin-top:28px;background:#10231F;color:#FFFFFF;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px"><span style="font-weight:700;color:#F4A93C">Free guidance</span><strong style="font-family:'Space Grotesk',sans-serif;font-size:24px;line-height:1.25">Want a personal plan for {{ courseName }}?</strong><span style="font-size:15px;line-height:1.6;color:#D5DDD6">Career guidance is only for engineering 1st and 2nd year students.</span><button type="button" data-click="{{ goGuidance }}" style="align-self:flex-start;min-height:48px;padding:0 22px;border:0;border-radius:999px;background:#F4A93C;color:#10231F;font:inherit;font-weight:700;cursor:pointer">Book My Free Session</button></div></div></section></div></sc-if>
 <sc-if value="{{ isSoon }}"><div style="min-height:calc(100vh - 170px);background:#F5F7F3;color:#10231F;display:flex;align-items:center;justify-content:center;padding:72px 24px;box-sizing:border-box"><section id="soon" style="max-width:800px;text-align:center;display:flex;flex-direction:column;gap:16px"><span style="font-weight:700;color:#0E5A4A">{{ soonLabel }}</span><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,6vw,60px);line-height:1.15;text-wrap:balance">Updates are coming soon. Stay tuned!</h2></section></div></sc-if>
 <sc-if value="{{ isBlogs }}"><div style="min-height:calc(100vh - 170px);background:#F5F7F3;color:#10231F;display:flex;align-items:center;justify-content:center;padding:72px 24px;box-sizing:border-box"><section id="blogs" style="max-width:800px;text-align:center;display:flex;flex-direction:column;gap:16px"><span style="font-weight:700;color:#0E5A4A">Blogs</span><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(34px,6vw,60px);line-height:1.15;text-wrap:balance">Updates are coming soon. Stay tuned!</h2></section></div></sc-if>
 <sc-if value="{{ isThanks }}"><div style="min-height:calc(100vh - 170px);background:#F5F7F3;color:#10231F;display:flex;align-items:center;justify-content:center;padding:72px 24px;box-sizing:border-box"><section style="max-width:720px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px"><span aria-hidden="true" style="width:72px;height:72px;border-radius:999px;background:#0E5A4A;color:#FFFFFF;font-size:36px;display:flex;align-items:center;justify-content:center">&#10003;</span><h2 style="margin:0;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,5vw,48px);line-height:1.2;text-wrap:balance">You took a great step by registering here.</h2><p style="margin:0;font-size:20px;line-height:1.6;color:#46574F">Our team will get back to you on this.</p><p style="margin:0;font-size:14px;color:#6B5A2E;background:#FDF0D5;border-radius:10px;padding:10px 16px">Preview site: details are not saved yet.</p><p style="margin:0;font-size:16px;color:#46574F">Questions? Write to <a href="mailto:adminaidisha@gmail.com" style="color:#0E5A4A;font-weight:600">adminaidisha@gmail.com</a></p><a href="#home" data-click="{{ goHome }}" style="display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:#10231F;color:#FFFFFF;font-weight:600;text-decoration:none">Back to Home</a></section></div></sc-if>
@@ -190,7 +191,7 @@ class Component extends DCLogic {
       if (error) return this.setState({ error });
       box.querySelectorAll('input, select').forEach((f) => { if (f.type === 'checkbox') f.checked = false; else f.value = ''; });
       this.passed = true;
-      if (!gate && box.id !== 'signup') { if (ROLE_SET.includes(this.state.topic)) { this.setState({ role: this.state.topic }); return this.go('role')(); } this.setState({ soon: this.state.topic }); return this.go('soon')(); }
+      if (!gate && box.id !== 'signup') { if (ROLE_SET.includes(this.state.topic)) { this.setState({ role: this.state.topic }); return this.go('role')(); } if (COURSE_ROWS[this.state.topic]) { this.setState({ course: this.state.topic }); return this.go('course')(); } this.setState({ soon: this.state.topic }); return this.go('soon')(); }
       this.go(gate || 'thanks')();
     };
     const S = (when, title, text) => ({ when, title, text });
@@ -385,8 +386,598 @@ class Component extends DCLogic {
       PH('Law and disputes'),
       PP('These terms are governed by the laws of India, and the courts in India have jurisdiction over disputes. If you have a problem, please write to us first at the email below so we can try to sort it out.')
     ];
+const COURSE_ROWS = {
+ "Gen AI": [
+  {
+   "t": "English · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLQxDHpeGU14AIu52l2OlIJs9z94yTFR_t"
+  },
+  {
+   "t": "English · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLlrxD0HtieHj2nfK54c62lcs3-YSTx3Je"
+  },
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=mEsleV16qdo"
+  },
+  {
+   "t": "English · Video 2",
+   "u": "https://www.youtube.com/watch?v=wKYPrIk7fAE"
+  },
+  {
+   "t": "English · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLA1lVIthbM1D5I6r5uY2K89X1KD2w5LNh"
+  },
+  {
+   "t": "English · Playlist 4",
+   "u": "https://www.youtube.com/playlist?list=PLEiEAq2VkUULjxp4UxA9Z4ca5pvHqFmy7"
+  },
+  {
+   "t": "English · Playlist 5",
+   "u": "https://www.youtube.com/playlist?list=PLdo5W4Nhv31bFkfsfPDJcvuczC5baEFGy"
+  },
+  {
+   "t": "Hindi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLd7PleJR_EFfRYiLdagOsv4FczMl1Cxt_"
+  },
+  {
+   "t": "Hindi · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLSwH4ViBDl2TmkWPtnB6UAzBKD-_QTtoK"
+  },
+  {
+   "t": "Hindi · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLUhY5ME1VdItcTMnzYakPdYJWorU6IdKk"
+  },
+  {
+   "t": "Hindi · Playlist 4",
+   "u": "https://www.youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0"
+  },
+  {
+   "t": "Telugu · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLNzPSumm2VgXKTnpZRYXqtDTrXKzhkSjw"
+  },
+  {
+   "t": "Telugu · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLS35oML-3tV8wRpcEmlf192ZALJKA16Uc"
+  },
+  {
+   "t": "Telugu · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLXx2-0oYp1LOpBT06L1kLIGm3zjQ6gEGI"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=TcGPKDYgHk8"
+  },
+  {
+   "t": "Tamil · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLLa_h7BriLH3KxZ6gs8rDmn-Q8sN3QzXM"
+  },
+  {
+   "t": "Tamil · Video 1",
+   "u": "https://www.youtube.com/watch?v=zE4yHCytmFc"
+  },
+  {
+   "t": "Tamil · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PL5itdT07Pm8zaDuoGcWg_Bb_qf1l22INy"
+  },
+  {
+   "t": "Tamil · Video 2",
+   "u": "https://www.youtube.com/watch?v=CK0tcl-G5Ws"
+  },
+  {
+   "t": "Kannada · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLQztdyH5OY4CaqvB77ZO2IRmbzvvV-uFS"
+  },
+  {
+   "t": "Kannada · Video 1",
+   "u": "https://www.youtube.com/watch?v=hBguZHpLrSY"
+  },
+  {
+   "t": "Marathi · Video 1",
+   "u": "https://www.youtube.com/watch?v=bP9kyryJIF8"
+  },
+  {
+   "t": "Marathi · Video 2",
+   "u": "https://www.youtube.com/watch?v=BwCNbim3gao"
+  },
+  {
+   "t": "Marathi · Video 3",
+   "u": "https://www.youtube.com/watch?v=DIHLZfdVNmM"
+  },
+  {
+   "t": "Malayalam · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLIkcNNEt2N3CSXI-Nbi4Sm7qOi2_Owwr5"
+  },
+  {
+   "t": "Malayalam · Video 1",
+   "u": "https://www.youtube.com/watch?v=bnQ2SwHC-Fs"
+  }
+ ],
+ "Agentic AI": [
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=Cw2b7h6yHMo"
+  },
+  {
+   "t": "English · Video 2",
+   "u": "https://www.youtube.com/watch?v=15_pppse4fY"
+  },
+  {
+   "t": "English · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLv8Cp2NvcY8DeLpPBREcC9aU8ESfYeSeX"
+  },
+  {
+   "t": "English · Video 3",
+   "u": "https://www.youtube.com/watch?v=8pE1krNmqCo"
+  },
+  {
+   "t": "English · Video 4",
+   "u": "https://www.youtube.com/watch?v=eooxQPZQUEM"
+  },
+  {
+   "t": "English · Video 5",
+   "u": "https://www.youtube.com/watch?v=Pn95eOlw5qk"
+  },
+  {
+   "t": "English · Video 6",
+   "u": "https://www.youtube.com/watch?v=rV3HJ4LEZ7k"
+  },
+  {
+   "t": "English · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLkz_y24mlSJZ9SFlc9O4Q4Grli5SQDbrB"
+  },
+  {
+   "t": "Hindi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLlSLJhV9FomIU8A1bkP4If5Xuea2oJcqE"
+  },
+  {
+   "t": "Hindi · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLinedj3B30sCzJnjhtEZBpKGtC1Xk7z5Z"
+  },
+  {
+   "t": "Hindi · Video 1",
+   "u": "https://www.youtube.com/watch?v=pmLYRRyLcJo"
+  },
+  {
+   "t": "Telugu · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLKVhhLOQEEH0PAZ3qsW1F2Zua88S_pfHr"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=huAyN6TOz38"
+  },
+  {
+   "t": "Telugu · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PL8qeqP57-QAYITuzxIiShes9GR5dObHjh"
+  },
+  {
+   "t": "Telugu · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLVG0Zju2HPJeSBOPHsqdrmFZACtpDmFeY"
+  },
+  {
+   "t": "Tamil · Video 1",
+   "u": "https://www.youtube.com/watch?v=0tJRfOzdMLo"
+  },
+  {
+   "t": "Tamil · Video 2",
+   "u": "https://www.youtube.com/watch?v=x7TEToMcTCg"
+  },
+  {
+   "t": "Tamil · Video 3",
+   "u": "https://www.youtube.com/watch?v=mpdF__cJIqM"
+  },
+  {
+   "t": "Kannada · Video 1",
+   "u": "https://www.youtube.com/watch?v=rczYN4Cnu18"
+  },
+  {
+   "t": "Kannada · Video 2",
+   "u": "https://www.youtube.com/watch?v=rfOUg7hdi_E"
+  },
+  {
+   "t": "Kannada · Video 3",
+   "u": "https://www.youtube.com/watch?v=QqNJzc3BSa4"
+  },
+  {
+   "t": "Marathi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLni-FOBLeRrB4VmjawZKvwTENkeeSQPTX"
+  },
+  {
+   "t": "Malayalam · Video 1",
+   "u": "https://www.youtube.com/watch?v=6zw-S0TimZk"
+  },
+  {
+   "t": "Malayalam · Video 2",
+   "u": "https://www.youtube.com/watch?v=HuEvEqnIFIg"
+  },
+  {
+   "t": "Malayalam · Video 3",
+   "u": "https://www.youtube.com/watch?v=vCVH4XOQILA"
+  }
+ ],
+ "AI/ML": [
+  {
+   "t": "English · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLfFghEzKVmjvII5ZcBnFWQOUjtUVdDnmo"
+  },
+  {
+   "t": "English · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLZoTAELRMXVPBTrWtJkn3wWQxZkmTXGwe"
+  },
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=hhGPiDrUe1c"
+  },
+  {
+   "t": "English · Video 2",
+   "u": "https://www.youtube.com/watch?v=Mo9nBd1Qqyg"
+  },
+  {
+   "t": "English · Video 3",
+   "u": "https://www.youtube.com/watch?v=MsVujBISof8"
+  },
+  {
+   "t": "English · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLaldQ9PzZd9qT0KsKJ7yCq70iFFP3MFJ5"
+  },
+  {
+   "t": "Hindi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLfP3JxW-T70Hh7j17_NLzjZ8CejSPx40V"
+  },
+  {
+   "t": "Hindi · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PL9eEJCgAwXsv7fCaris873YS2wRyO_rjK"
+  },
+  {
+   "t": "Hindi · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLlpUUtQ9RrF4o3UTYbc4cP3NCEyE5BwX5"
+  },
+  {
+   "t": "Hindi · Playlist 4",
+   "u": "https://www.youtube.com/playlist?list=PLaldQ9PzZd9qT0KsKJ7yCq70iFFP3MFJ5"
+  },
+  {
+   "t": "Telugu · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLxRmJVet9ttSlrl4nqzqWZ5N-KHdHtpuX"
+  },
+  {
+   "t": "Telugu · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLgn-egCy8I3Iy4eAqpuaVQ0J27u-2xH-R"
+  },
+  {
+   "t": "Telugu · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLNgUoiw7tLC5TBRB5VxvYs648GrCs7nI2"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=HYM7XL52XZQ"
+  },
+  {
+   "t": "Tamil · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PL2yYy5QOdXJsMOqsPZWuV8qbYPduDeWr6"
+  },
+  {
+   "t": "Tamil · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLyqSpQzTE6M-9thAeyB2mRFYvvW8AWxXX"
+  },
+  {
+   "t": "Tamil · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLde1C_FmYf1DWazTrrGlxIWXO1y8nyak1"
+  },
+  {
+   "t": "Tamil · Playlist 4",
+   "u": "https://www.youtube.com/playlist?list=PL6yMCxtZM6g_ilywH39m75GxgKG9wgGfG"
+  },
+  {
+   "t": "Kannada · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLmhWkRExgjjAw4DsqeAxiD7C9d6IU_iof"
+  },
+  {
+   "t": "Kannada · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLBylmHF1VHV1W9EHTJD3_UmwnjXFdRdPU"
+  },
+  {
+   "t": "Kannada · Video 1",
+   "u": "https://www.youtube.com/watch?v=KpiSRshpIy0"
+  },
+  {
+   "t": "Marathi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLgzAo-1vtf2t0mvv19z7Q5QCBMxm2G5gd"
+  },
+  {
+   "t": "Malayalam · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PL8TFnSWEDfksKJkIa_g-_OcuDlvOu8rgT"
+  },
+  {
+   "t": "Malayalam · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PL_tFxpem0EliFxzyGe6_Bj6OMG6A1TB80"
+  },
+  {
+   "t": "Malayalam · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLsHeysRLZ4MJ9VIeE2G0sbFkO4CYmSv_C"
+  }
+ ],
+ "Physical AI": [
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=Q4p03s60MQQ"
+  },
+  {
+   "t": "English · Video 2",
+   "u": "https://www.youtube.com/watch?v=x35bs2XFi0w"
+  },
+  {
+   "t": "English · Video 3",
+   "u": "https://www.youtube.com/watch?v=5Cn_KCHVEEM"
+  },
+  {
+   "t": "English · Video 4",
+   "u": "https://www.youtube.com/watch?v=KiQ8PJuW31U"
+  },
+  {
+   "t": "Hindi · Video 1",
+   "u": "https://www.youtube.com/watch?v=0WPVz1PZInc"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=XWU2GEmjCnY"
+  },
+  {
+   "t": "Telugu · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLDVzjkkt3vA0ryTz1GL3ditM_jVQJ3sKS"
+  },
+  {
+   "t": "Tamil · Video 1",
+   "u": "https://www.youtube.com/watch?v=8wHQ7iBYhVw"
+  }
+ ],
+ "Context Engineering": [
+  {
+   "t": "English · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLJ0cHGb-LuN9qeUnxorSLZ7oxiYgSkoy9"
+  },
+  {
+   "t": "English · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLnH2pfPCPZsIx64SoR_5beZTycIyghExz"
+  },
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=4GiqzUHD5AA"
+  },
+  {
+   "t": "English · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLPTV0NXA_ZSj-E8A1DBvbWIYGxC46u-Hd"
+  },
+  {
+   "t": "Hindi · Video 1",
+   "u": "https://www.youtube.com/watch?v=SfKUve1hdIA"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=ntY8S6-ntdo"
+  },
+  {
+   "t": "Telugu · Video 2",
+   "u": "https://www.youtube.com/watch?v=2pkE6507mnE"
+  },
+  {
+   "t": "Telugu · Video 3",
+   "u": "https://www.youtube.com/watch?v=fElbS9gFUI8"
+  },
+  {
+   "t": "Telugu · Video 4",
+   "u": "https://www.youtube.com/watch?v=T0uUnErznxY"
+  },
+  {
+   "t": "Tamil · Video 1",
+   "u": "https://www.youtube.com/watch?v=JB8DNEEEyy4"
+  },
+  {
+   "t": "Malayalam · Video 1",
+   "u": "https://www.youtube.com/watch?v=K2y3KWERBkU"
+  },
+  {
+   "t": "Malayalam · Video 2",
+   "u": "https://www.youtube.com/watch?v=pEEc1mujf-o"
+  }
+ ],
+ "Prompt Engineering": [
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=_ZvnD73m40o"
+  },
+  {
+   "t": "English · Video 2",
+   "u": "https://www.youtube.com/watch?v=n0VpK1RfYGA"
+  },
+  {
+   "t": "English · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLXwTOG3-tRwgaKiPZceJ-SwIOYu5yX7_Z"
+  },
+  {
+   "t": "English · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PL9ooVrP1hQOE5dmqWrYQqQTX-FFyfYdLf"
+  },
+  {
+   "t": "Hindi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLXwTOG3-tRwhCyXOmKKqOAPWPDDmiWkT1"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=mfB-DyHvUvc"
+  },
+  {
+   "t": "Telugu · Video 2",
+   "u": "https://www.youtube.com/watch?v=kK7eXB_r0bk"
+  },
+  {
+   "t": "Telugu · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLNgoFk5SYUgnte6sqbwyeKAMfvhqLcnkv"
+  },
+  {
+   "t": "Telugu · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PL2jsApLTND7TPELnfTDXuMI_V60HP3HQW"
+  },
+  {
+   "t": "Kannada · Video 1",
+   "u": "https://www.youtube.com/watch?v=KJKYYTvcB00"
+  },
+  {
+   "t": "Kannada · Video 2",
+   "u": "https://www.youtube.com/watch?v=EG7704V3kbg"
+  },
+  {
+   "t": "Kannada · Video 3",
+   "u": "https://www.youtube.com/watch?v=m7OiRsZ5nsk"
+  },
+  {
+   "t": "Kannada · Video 4",
+   "u": "https://www.youtube.com/watch?v=bEGL-LKHP3A"
+  },
+  {
+   "t": "Malayalam · Video 1",
+   "u": "https://www.youtube.com/watch?v=ixPv5K2pBKc"
+  },
+  {
+   "t": "Malayalam · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PL1JrLEBAapUWyYE8XbE6nZ1wL-bjucMor"
+  },
+  {
+   "t": "Malayalam · Video 2",
+   "u": "https://www.youtube.com/watch?v=uFOGV1lFZJI"
+  }
+ ],
+ "Data Science & Analytics": [
+  {
+   "t": "English · Video 1",
+   "u": "https://www.youtube.com/watch?v=VaSjiJMrq24"
+  },
+  {
+   "t": "Hindi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLTDARY42LDV4qqiJd1Z1tShm3mp9-rP4v"
+  },
+  {
+   "t": "Telugu · Video 1",
+   "u": "https://www.youtube.com/watch?v=WKHlx--15_I"
+  },
+  {
+   "t": "Telugu · Video 2",
+   "u": "https://www.youtube.com/watch?v=Lc79W9d92ZU"
+  },
+  {
+   "t": "Telugu · Video 3",
+   "u": "https://www.youtube.com/watch?v=oHDJ3VvGbUQ"
+  },
+  {
+   "t": "Telugu · Video 4",
+   "u": "https://www.youtube.com/watch?v=hKTjJydLe3I"
+  },
+  {
+   "t": "Tamil · Video 1",
+   "u": "https://www.youtube.com/watch?v=yj1SZ4IyfBc"
+  },
+  {
+   "t": "Tamil · Video 2",
+   "u": "https://www.youtube.com/watch?v=k6HOBjkUkE4"
+  },
+  {
+   "t": "Kannada · Video 1",
+   "u": "https://www.youtube.com/watch?v=12Rz5pRrf0k"
+  },
+  {
+   "t": "Kannada · Video 2",
+   "u": "https://www.youtube.com/watch?v=2UkzFEmOSnc"
+  },
+  {
+   "t": "Marathi · Video 1",
+   "u": "https://www.youtube.com/watch?v=sLdP6MFTkAM"
+  },
+  {
+   "t": "Malayalam · Video 1",
+   "u": "https://www.youtube.com/watch?v=etKzBegy3jg"
+  },
+  {
+   "t": "Malayalam · Video 2",
+   "u": "https://www.youtube.com/watch?v=Uh_pFjNfdL8"
+  },
+  {
+   "t": "Malayalam · Video 3",
+   "u": "https://www.youtube.com/watch?v=RRh4ggd0FuI"
+  }
+ ],
+ "Full Stack + AI": [
+  {
+   "t": "English · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PL9ooVrP1hQOGTHk2auXsk3cyqRBbbsQ6l"
+  },
+  {
+   "t": "English · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLwoh6bBAszPrES-EOajos_E9gvRbL27wz"
+  },
+  {
+   "t": "English · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PLU2wpJsXyAjmi_sMxDz5nxAb80zGhqTzu"
+  },
+  {
+   "t": "Hindi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PL-CeQccLavFeytqS_ALj97JNd4PF4gc1z"
+  },
+  {
+   "t": "Telugu · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLL2LIzssz5G_BAsTsgv9IUBsPODX_Fit0"
+  },
+  {
+   "t": "Telugu · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLXnOxdiocBo9vXiuAtc8lw-8pMBtMgjCY"
+  },
+  {
+   "t": "Telugu · Playlist 3",
+   "u": "https://www.youtube.com/playlist?list=PL2Kd-KQLppEFbfdJHywOu6b_GAjn3LxE1"
+  },
+  {
+   "t": "Telugu · Playlist 4",
+   "u": "https://www.youtube.com/playlist?list=PLh6Yk2rpZu2LmrV_eISvxHMH5shEvOOUL"
+  },
+  {
+   "t": "Tamil · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLla-GdVgzZZV-z0Gxc7rkrV4cuqYSNZMy"
+  },
+  {
+   "t": "Kannada · Video 1",
+   "u": "https://www.youtube.com/watch?v=jf5cRAaQQ8g"
+  },
+  {
+   "t": "Kannada · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLlGueSbLhZoAd3iIu-ZsX-YPeYnxrvUwG"
+  },
+  {
+   "t": "Kannada · Playlist 2",
+   "u": "https://www.youtube.com/playlist?list=PLUZkVL-W-8GJwT6eruD4qzeV9jfUXXo33"
+  },
+  {
+   "t": "Kannada · Video 2",
+   "u": "https://www.youtube.com/watch?v=i9H-fbfqxSk"
+  },
+  {
+   "t": "Marathi · Playlist 1",
+   "u": "https://www.youtube.com/playlist?list=PLmqqYA4ufA94ueL_zSBqcR1Ttmd_1Pf59"
+  },
+  {
+   "t": "Malayalam · Video 1",
+   "u": "https://www.youtube.com/watch?v=GwO_jKlb6g4"
+  },
+  {
+   "t": "Malayalam · Video 2",
+   "u": "https://www.youtube.com/watch?v=GS1Bj8THhjU"
+  },
+  {
+   "t": "Malayalam · Video 3",
+   "u": "https://www.youtube.com/watch?v=qruKfTi4Mtg"
+  }
+ ]
+};
     const openers = {};
-    names.forEach((n, k) => { openers['open' + k] = () => { if (this.passed) { if (ROLE_SET.includes(n)) { this.setState({ role: n }); this.go('role')(); } else { this.setState({ soon: n }); this.go('soon')(); } } else this.setState({ topic: n, sent: false }); }; });
+    names.forEach((n, k) => { openers['open' + k] = () => { if (this.passed) { if (ROLE_SET.includes(n)) { this.setState({ role: n }); this.go('role')(); } else if (COURSE_ROWS[n]) { this.setState({ course: n }); this.go('course')(); } else { this.setState({ soon: n }); this.go('soon')(); } } else this.setState({ topic: n, sent: false }); }; });
     const tv = {};
     ['jobs','fresh','skills','new'].forEach((k) => { const on = this.state.tab === k; tv['on_' + k] = on; tv['bg_' + k] = on ? '#0E5A4A' : '#FFFFFF'; tv['fg_' + k] = on ? '#FFFFFF' : '#0E5A4A'; tv['tab_' + k] = () => this.setState({ tab: k }); });
     return {
@@ -405,7 +996,7 @@ class Component extends DCLogic {
       },
       closeForm: () => this.setState({ topic: '', gate: '', error: '', sent: false }),
       ...roleVals, isRole: page === 'role', isPrivacy: page === 'privacy', isTerms: page === 'terms', termsBlocks: TERMS, goTerms: this.go('terms'), privBlocks: PRIV, goPrivacy: this.go('privacy'),
-      isHome: page === 'home', isCourses: page === 'courses', isRoadmap: page === 'roadmap', isQuiz: page === 'quiz', isGuidance: page === 'guidance', isThanks: page === 'thanks', isSoon: page === 'soon', soonLabel: this.state.soon || '', isBlogs: page === 'blogs', cBlogs: tint('blogs'), isInternships: page === 'internships', cInternships: tint('internships'),
+      isHome: page === 'home', isCourses: page === 'courses', isRoadmap: page === 'roadmap', isQuiz: page === 'quiz', isGuidance: page === 'guidance', isThanks: page === 'thanks', isSoon: page === 'soon', soonLabel: this.state.soon || '', isCourse: page === 'course', courseName: this.state.course || '', courseRows: COURSE_ROWS[this.state.course] || [], isBlogs: page === 'blogs', cBlogs: tint('blogs'), isInternships: page === 'internships', cInternships: tint('internships'),
       cHome: tint('home'), cCourses: tint('courses'), cRoadmap: page === 'role' ? '#F4A93C' : tint('roadmap'), cQuiz: tint('quiz'), cGuidance: tint('guidance'),
       goHome: this.go('home'), goCourses: this.go('courses'), goRoadmap: this.go('roadmap'), goQuiz: this.go('quiz'), goSignup: this.go('guidance'), goGuidance: this.go('guidance'), goInternships: this.go('internships'), goBlogs: this.go('blogs'),
       asking: !done, done, step: i + 1, pct: Math.round((i / ITEMS.length) * 100),
